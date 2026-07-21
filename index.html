@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biodata Saya</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="background-circle one"></div>
+<div class="background-circle two"></div>
+
+<header>
+
+<h1>Biodata Saya</h1>
+
+<nav>
+
+<a href="#profil">Profil</a>
+<a href="#hobi">Hobi</a>
+<a href="#tentang">Tentang Saya</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>Selamat Datang</h2>
+
+<p>
+Website biodata pribadi dengan tema biru muda elegant
+yang modern, interaktif, dan nyaman dipandang.
+</p>
+
+<a href="#profil" class="btn">
+Lihat Biodata
+</a>
+
+</div>
+
+</section>
+
+<section id="profil" class="card reveal">
+
+<h2>Profil</h2>
+
+<div class="info">
+
+<div>
+<b>Nama</b>
+<p>Fanesa Anggun Aurelia</p>
+</div>
+
+<div>
+<b>Kelas</b>
+<p>XI RPL</p>
+</div>
+
+<div>
+<b>Alamat</b>
+<p>Trayu</p>
+</div>
+
+<div>
+<b>Jenis Kelamin</b>
+<p>Perempuan</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="hobi" class="card reveal">
+
+<h2>Hobi</h2>
+
+<div class="gallery">
+
+<div class="item">
+
+<img src="Hobi.jpg" alt="Hobi">
+
+<h3>Berenang</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tentang" class="card reveal">
+
+<h2>Tentang Saya</h2>
+
+<p>
+
+kelebihan saya hobi berenang dan suka banget sama menari
+kekurangan kurang memahami tentang komputer
+
+</p>
+
+</section>
+
+<footer>
+
+Copyright © 2026
+
+</footer>
+
+<script>
+
+const reveals=document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll",()=>{
+
+reveals.forEach(r=>{
+
+let top=r.getBoundingClientRect().top;
+
+if(top<window.innerHeight-120){
+
+r.classList.add("active");
+
+}
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
